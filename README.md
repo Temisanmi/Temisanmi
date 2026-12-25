@@ -12,10 +12,9 @@
 ### 🚀 About Me
 
 Software Engineering student specializing in Java &amp; Spring Boot backend engineering. I build the backbone of complete, ready-to-deploy web apps.
-
-🔭 &nbsp;I'm currently working on **Kiki — a marketplace app (vanilla JS frontend + Spring Boot backend)**  
+  
 🌱 &nbsp;I'm currently learning **Deepening my Spring boot understanding and Rust**  
-👯 &nbsp;I'm looking to collaborate on **Backend development for web apps**  
+👯 &nbsp;I'm looking to collaborate on **Backend development for web & mobile apps**  
 💬 &nbsp;Ask me about **Java, Spring Boot, REST APIs**  
 😄 &nbsp;Pronouns: **HE/HIM**
 
